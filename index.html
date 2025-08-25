@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Gallery Slider</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+</head>
+<body>
+    <div id="loading" class="loading-screen">
+        <div class="spinner"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Modern Gallery by M.Anas</h1>
+            <button id="playPauseBtn" class="play-pause-btn">
+                <span class="icon">⏸️</span>
+                <span class="text">Pause</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="gallery-card">
+             
+                <div class="image-container">
+                    <div id="imageSlider" class="image-slider">
+                        
+                    </div>
+                    
+                  
+                    <button id="prevBtn" class="nav-btn nav-btn-left">‹</button>
+                    <button id="nextBtn" class="nav-btn nav-btn-right">›</button>
+                </div>
+
+               
+                <div id="dotIndicators" class="dot-indicators">
+                    
+                </div>
+            </div>
+
+           
+            <div id="thumbnailStrip" class="thumbnail-strip">
+               
+            </div>
+
+           
+            <div class="instructions">
+                <p>Use arrow keys to navigate • Press spacebar to pause/play • Click thumbnails to jump to image</p>
+            </div>
+        </div>
+    </main>
+
+    
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button id="closeLightbox" class="close-btn">×</button>
+            <img id="lightboxImage" src="/placeholder.svg" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
